@@ -12,9 +12,19 @@ What number would you like to compute the factorial for? 4
 24
 */
 
+import java.util.Scanner;
+
 public class Factorial {
 
     public static void main(String[] args) {
-
+        Scanner input = new Scanner(System.in);
+        System.out.println("What number would you like to compute the factorial for?");
+        int number = input.nextInt();
+        int factorial = number;              //Starting point
+        while(number > 1){
+            factorial = factorial * (number - 1);  //Using Factorial to update what step it is in
+            number = number - 1;                   //get the next number for next step
+        }
+        System.out.println(factorial);
     }
 }

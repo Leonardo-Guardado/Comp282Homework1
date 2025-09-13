@@ -18,9 +18,28 @@ package threeStrings;
 //Third string? donuts
 //go + fish is not equal to donuts!
 
+import java.util.Scanner;
+
 public class ThreeStrings {
 
     public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("First String? ");
+        String a = input.nextLine();
+        System.out.println();
+        System.out.print("Second String? ");
+        String b = input.nextLine();
+        System.out.println();
+        System.out.print("Third String? ");
+        String c = input.nextLine();
+        System.out.println();
 
+        if(a.concat(b).equals(c)){
+            System.out.println(a + " + " + b + " is equal to " + c + "!");
+        }
+        else{
+            System.out.println(a + " + " + b + " is NOT equal to " + c + "!");
+        }
+        input.close();
     }
 }
