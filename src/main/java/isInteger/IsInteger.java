@@ -7,17 +7,21 @@ public class IsInteger {
         //    string “123” is an integer, but the string “hello” is not.
 
         Scanner input = new Scanner(System.in);     // Scanner to use for any input
+        System.out.println("Write a string:");
         String a = input.nextLine();                //Getting string
+        System.out.println();
         //
         //    It is an integer if all of the characters in the string are digits.
         //    Return true if it is an integer, or false if it is not.
         //
         try{
             Integer.parseInt(a);
-            System.out.println("Is an Integer");
+            System.out.println(a + " is an Integer");
         }                                                   //try and catch statement to catch string without error
         catch (NumberFormatException e){
-            System.out.println("Not an integer");
+            System.out.println(a + " is NOT an integer");
         }
+
+        input.close();
     }
 }

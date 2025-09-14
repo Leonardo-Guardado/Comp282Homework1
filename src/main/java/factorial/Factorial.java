@@ -26,5 +26,7 @@ public class Factorial {
             number = number - 1;                   //get the next number for next step
         }
         System.out.println(factorial);
+
+        input.close();      //Close Scanner
     }
 }

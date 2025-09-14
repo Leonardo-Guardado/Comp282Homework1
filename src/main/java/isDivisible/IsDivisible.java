@@ -37,6 +37,7 @@ public class IsDivisible {
         else{
             System.out.println("Not Divisible");
         }
+        input.close();   //Close Scanner
     }
     //-----------------------------------------------------------------------------------------
 
